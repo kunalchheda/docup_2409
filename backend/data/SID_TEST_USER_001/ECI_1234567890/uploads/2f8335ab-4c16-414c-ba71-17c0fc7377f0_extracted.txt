@@ -1,0 +1,3 @@
+[EXTRACTED TEXT FROM test_html_file.html]
+
+This is mock extracted text from the HTML document. The content includes web-based information about the company, its services, and financial data.

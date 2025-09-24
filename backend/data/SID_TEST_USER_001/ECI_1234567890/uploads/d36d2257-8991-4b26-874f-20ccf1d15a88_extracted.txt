@@ -1,0 +1,3 @@
+[EXTRACTED TEXT FROM test_csv_file.csv]
+
+This is mock extracted structured data from the CSV file. The file contains tabular data with financial metrics, performance indicators, and analytical insights.

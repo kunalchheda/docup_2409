@@ -1,0 +1,13 @@
+This is a test document for the Document Summarizer application.
+        
+Company: Test Corporation
+Industry: Banking and Financial Services
+Revenue: $100M annually
+Employees: 500+
+Market Position: Leading regional bank
+
+Financial Highlights:
+- Strong revenue growth of 15% YoY
+- Improved profit margins
+- Solid balance sheet
+- Expanding customer base

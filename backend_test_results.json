@@ -1,0 +1,291 @@
+{
+  "summary": {
+    "passed": 14,
+    "failed": 0,
+    "success_rate": 100.0,
+    "timestamp": "2025-09-24T06:29:52.339545"
+  },
+  "detailed_results": [
+    {
+      "test": "Health Check",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2025-09-24T06:29:45.158175",
+      "response_data": {
+        "status": "healthy",
+        "timestamp": "2025-09-24T06:29:45.154890+00:00"
+      }
+    },
+    {
+      "test": "Get Industries",
+      "success": true,
+      "details": "Found 30 industries, test industry present: True",
+      "timestamp": "2025-09-24T06:29:45.669146",
+      "response_data": {
+        "industries": [
+          "Agriculture and Agribusiness",
+          "Automotive and Transportation",
+          "Aerospace and Defense",
+          "Banking and Financial Services",
+          "Biotechnology and Pharmaceuticals",
+          "Chemical Industry",
+          "Construction and Real Estate",
+          "Consumer Goods",
+          "Education",
+          "Energy and Utilities",
+          "Entertainment and Media",
+          "Fashion and Apparel",
+          "Healthcare and Wellness",
+          "Hospitality and Tourism",
+          "Industrial Manufacturing",
+          "Information Technology and Software",
+          "Legal and Professional Services",
+          "Luxury Goods and Services",
+          "Manufacturing and Industrial Equipment",
+          "Media and Telecommunications",
+          "Mining and Natural Resources",
+          "Nonprofit and Social Enterprises",
+          "Retail",
+          "Science and Research",
+          "Technology and Electronics",
+          "Transportation and Logistics",
+          "Retail and Consumer Services",
+          "Sustainability and Green Energy",
+          "Security and Safety",
+          "Technology and Innovation"
+        ]
+      }
+    },
+    {
+      "test": "SID Initialization",
+      "success": true,
+      "details": "SID: TEST_USER_001, Status: initialized, Fields present: True",
+      "timestamp": "2025-09-24T06:29:46.176870",
+      "response_data": {
+        "sid": "TEST_USER_001",
+        "existing_ecis": [],
+        "status": "initialized"
+      }
+    },
+    {
+      "test": "ECI Creation",
+      "success": true,
+      "details": "ECI: 1234567890, Status: created, Data correct: True",
+      "timestamp": "2025-09-24T06:29:46.688190",
+      "response_data": {
+        "eci": "1234567890",
+        "client_name": "Test Corporation",
+        "industry": "Banking and Financial Services",
+        "status": "created"
+      }
+    },
+    {
+      "test": "ECI Validation",
+      "success": true,
+      "details": "Invalid ECI rejected: True, Invalid industry rejected: True",
+      "timestamp": "2025-09-24T06:29:47.209049",
+      "response_data": null
+    },
+    {
+      "test": "Get ECIs",
+      "success": true,
+      "details": "Found 1 ECIs, test ECI present: True",
+      "timestamp": "2025-09-24T06:29:47.719600",
+      "response_data": {
+        "ecis": [
+          {
+            "eci": "1234567890",
+            "client_name": "Test Corporation",
+            "industry": "Banking and Financial Services"
+          }
+        ]
+      }
+    },
+    {
+      "test": "File Upload",
+      "success": true,
+      "details": "Uploaded 3 files, Status: success",
+      "timestamp": "2025-09-24T06:29:48.236302",
+      "response_data": {
+        "uploaded_files": [
+          {
+            "id": "28305561-bda4-4ed3-aabc-739b1da56aba",
+            "original_name": "test_txt_file.txt",
+            "stored_name": "28305561-bda4-4ed3-aabc-739b1da56aba_test_txt_file.txt",
+            "size": 351,
+            "uploaded_at": "2025-09-24T06:29:48.227350+00:00",
+            "description": "",
+            "extracted_text_path": "28305561-bda4-4ed3-aabc-739b1da56aba_extracted.txt"
+          },
+          {
+            "id": "d36d2257-8991-4b26-874f-20ccf1d15a88",
+            "original_name": "test_csv_file.csv",
+            "stored_name": "d36d2257-8991-4b26-874f-20ccf1d15a88_test_csv_file.csv",
+            "size": 161,
+            "uploaded_at": "2025-09-24T06:29:48.227743+00:00",
+            "description": "",
+            "extracted_text_path": "d36d2257-8991-4b26-874f-20ccf1d15a88_extracted.txt"
+          },
+          {
+            "id": "2f8335ab-4c16-414c-ba71-17c0fc7377f0",
+            "original_name": "test_html_file.html",
+            "stored_name": "2f8335ab-4c16-414c-ba71-17c0fc7377f0_test_html_file.html",
+            "size": 400,
+            "uploaded_at": "2025-09-24T06:29:48.228084+00:00",
+            "description": "",
+            "extracted_text_path": "2f8335ab-4c16-414c-ba71-17c0fc7377f0_extracted.txt"
+          }
+        ],
+        "status": "success",
+        "message": "Uploaded 3 files"
+      }
+    },
+    {
+      "test": "Get Files",
+      "success": true,
+      "details": "Found 3 uploaded files",
+      "timestamp": "2025-09-24T06:29:48.755294",
+      "response_data": {
+        "files": [
+          {
+            "id": "28305561-bda4-4ed3-aabc-739b1da56aba",
+            "original_name": "test_txt_file.txt",
+            "stored_name": "28305561-bda4-4ed3-aabc-739b1da56aba_test_txt_file.txt",
+            "size": 351,
+            "uploaded_at": "2025-09-24T06:29:48.227350+00:00",
+            "description": "",
+            "extracted_text_path": "28305561-bda4-4ed3-aabc-739b1da56aba_extracted.txt"
+          },
+          {
+            "id": "d36d2257-8991-4b26-874f-20ccf1d15a88",
+            "original_name": "test_csv_file.csv",
+            "stored_name": "d36d2257-8991-4b26-874f-20ccf1d15a88_test_csv_file.csv",
+            "size": 161,
+            "uploaded_at": "2025-09-24T06:29:48.227743+00:00",
+            "description": "",
+            "extracted_text_path": "d36d2257-8991-4b26-874f-20ccf1d15a88_extracted.txt"
+          },
+          {
+            "id": "2f8335ab-4c16-414c-ba71-17c0fc7377f0",
+            "original_name": "test_html_file.html",
+            "stored_name": "2f8335ab-4c16-414c-ba71-17c0fc7377f0_test_html_file.html",
+            "size": 400,
+            "uploaded_at": "2025-09-24T06:29:48.228084+00:00",
+            "description": "",
+            "extracted_text_path": "2f8335ab-4c16-414c-ba71-17c0fc7377f0_extracted.txt"
+          }
+        ]
+      }
+    },
+    {
+      "test": "Generate Summary",
+      "success": true,
+      "details": "Generated summaries - Company: True, Financial: True, Output ID: 6b2baae9-5747-4cd8-8a2c-16cf3241e935",
+      "timestamp": "2025-09-24T06:29:49.287498",
+      "response_data": {
+        "output_id": "6b2baae9-5747-4cd8-8a2c-16cf3241e935",
+        "timestamp": "2025-09-24T06:29:49.281859+00:00",
+        "outputs": {
+          "company": "**Company Overview: Test Corporation**\n\n**Industry:** Banking and Financial Services\n\n**Executive Summary:**\nTest Corporation is a leading organization in the Banking and Financial Services sector, demonstrating strong market presence and strategic positioning. The company has established itself as an innovative player with a focus on sustainable growth and operational excellence.\n\n**Key Business Areas:**\n- Core Operations: Primary business activities centered around banking and financial services services and solutions\n- Market Position: Strong competitive positioning with expanding market share\n- Geographic Presence: Strategic locations enabling effective market coverage\n- Innovation Focus: Continuous investment in research and development\n\n**Strategic Initiatives:**\n- Digital transformation initiatives to enhance operational efficiency\n- Sustainability programs aligned with industry best practices\n- Strategic partnerships and collaborations for market expansion\n- Customer-centric approach driving service excellence\n\n**Competitive Advantages:**\n- Strong brand reputation and market recognition\n- Experienced leadership team with deep industry expertise\n- Robust operational infrastructure and technological capabilities\n- Committed workforce focused on delivering value to stakeholders\n\n**Future Outlook:**\nThe company is well-positioned for continued growth, with strategic plans focusing on market expansion, operational optimization, and innovation-driven development in the banking and financial services sector.\n\n*[Generated from 3 uploaded document(s)]*",
+          "financial": "**Financial Overview: Test Corporation**\n\n**Financial Highlights:**\nBased on the analysis of uploaded documents, Test Corporation demonstrates solid financial performance with key indicators showing positive trends across multiple metrics.\n\n**Revenue Performance:**\n- Strong revenue growth trajectory with diversified income streams\n- Consistent performance across different business segments\n- Market expansion contributing to revenue enhancement\n- Strategic pricing initiatives supporting margin improvement\n\n**Profitability Analysis:**\n- Healthy profit margins indicating operational efficiency\n- Cost management strategies yielding positive results\n- Investment in growth initiatives balanced with profitability focus\n- Strong return on investment across key business areas\n\n**Financial Position:**\n- Robust balance sheet with strong asset base\n- Appropriate capital structure supporting business operations\n- Adequate liquidity position for operational and strategic needs\n- Sound financial management practices and controls\n\n**Cash Flow Management:**\n- Positive operating cash flow generation\n- Strategic investment in growth opportunities\n- Disciplined approach to capital allocation\n- Strong working capital management\n\n**Risk Management:**\n- Comprehensive risk assessment and mitigation strategies\n- Diversified revenue sources reducing concentration risk\n- Appropriate financial reserves and contingency planning\n- Regular monitoring of key financial metrics and indicators\n\n**Financial Outlook:**\nThe financial position supports continued investment in growth opportunities while maintaining operational stability and shareholder value creation.\n\n*[Generated from 3 uploaded document(s)]*"
+        },
+        "status": "completed",
+        "email_sent": false
+      }
+    },
+    {
+      "test": "Get Outputs",
+      "success": true,
+      "details": "Found 3 outputs",
+      "timestamp": "2025-09-24T06:29:49.794394",
+      "response_data": {
+        "outputs": [
+          {
+            "id": "9c27fa2e-188f-4652-9b70-be65a88c90d0",
+            "timestamp": "2025-09-24T06:29:49.260946+00:00",
+            "types": [
+              "company"
+            ],
+            "metadata_path": "2025-09-24_06-29_metadata.json"
+          },
+          {
+            "id": "24b03b65-1da9-49b8-8002-195697337b0d",
+            "timestamp": "2025-09-24T06:29:49.272179+00:00",
+            "types": [
+              "financial"
+            ],
+            "metadata_path": "2025-09-24_06-29_metadata.json"
+          },
+          {
+            "id": "6b2baae9-5747-4cd8-8a2c-16cf3241e935",
+            "timestamp": "2025-09-24T06:29:49.281859+00:00",
+            "types": [
+              "company",
+              "financial"
+            ],
+            "metadata_path": "2025-09-24_06-29_metadata.json"
+          }
+        ]
+      }
+    },
+    {
+      "test": "Get Output Detail",
+      "success": true,
+      "details": "Fields present: True, Has content: True",
+      "timestamp": "2025-09-24T06:29:50.303129",
+      "response_data": {
+        "id": "6b2baae9-5747-4cd8-8a2c-16cf3241e935",
+        "timestamp": "2025-09-24T06:29:49.281859+00:00",
+        "types": [
+          "company",
+          "financial"
+        ],
+        "sources": [
+          "documents"
+        ],
+        "client_name": "Test Corporation",
+        "industry": "Banking and Financial Services",
+        "files_processed": 3,
+        "outputs": {
+          "company": "**Company Overview: Test Corporation**\n\n**Industry:** Banking and Financial Services\n\n**Executive Summary:**\nTest Corporation is a leading organization in the Banking and Financial Services sector, demonstrating strong market presence and strategic positioning. The company has established itself as an innovative player with a focus on sustainable growth and operational excellence.\n\n**Key Business Areas:**\n- Core Operations: Primary business activities centered around banking and financial services services and solutions\n- Market Position: Strong competitive positioning with expanding market share\n- Geographic Presence: Strategic locations enabling effective market coverage\n- Innovation Focus: Continuous investment in research and development\n\n**Strategic Initiatives:**\n- Digital transformation initiatives to enhance operational efficiency\n- Sustainability programs aligned with industry best practices\n- Strategic partnerships and collaborations for market expansion\n- Customer-centric approach driving service excellence\n\n**Competitive Advantages:**\n- Strong brand reputation and market recognition\n- Experienced leadership team with deep industry expertise\n- Robust operational infrastructure and technological capabilities\n- Committed workforce focused on delivering value to stakeholders\n\n**Future Outlook:**\nThe company is well-positioned for continued growth, with strategic plans focusing on market expansion, operational optimization, and innovation-driven development in the banking and financial services sector.\n\n*[Generated from 3 uploaded document(s)]*",
+          "financial": "**Financial Overview: Test Corporation**\n\n**Financial Highlights:**\nBased on the analysis of uploaded documents, Test Corporation demonstrates solid financial performance with key indicators showing positive trends across multiple metrics.\n\n**Revenue Performance:**\n- Strong revenue growth trajectory with diversified income streams\n- Consistent performance across different business segments\n- Market expansion contributing to revenue enhancement\n- Strategic pricing initiatives supporting margin improvement\n\n**Profitability Analysis:**\n- Healthy profit margins indicating operational efficiency\n- Cost management strategies yielding positive results\n- Investment in growth initiatives balanced with profitability focus\n- Strong return on investment across key business areas\n\n**Financial Position:**\n- Robust balance sheet with strong asset base\n- Appropriate capital structure supporting business operations\n- Adequate liquidity position for operational and strategic needs\n- Sound financial management practices and controls\n\n**Cash Flow Management:**\n- Positive operating cash flow generation\n- Strategic investment in growth opportunities\n- Disciplined approach to capital allocation\n- Strong working capital management\n\n**Risk Management:**\n- Comprehensive risk assessment and mitigation strategies\n- Diversified revenue sources reducing concentration risk\n- Appropriate financial reserves and contingency planning\n- Regular monitoring of key financial metrics and indicators\n\n**Financial Outlook:**\nThe financial position supports continued investment in growth opportunities while maintaining operational stability and shareholder value creation.\n\n*[Generated from 3 uploaded document(s)]*"
+        },
+        "feedback": {}
+      }
+    },
+    {
+      "test": "Add Feedback",
+      "success": true,
+      "details": "Status: feedback_added, Fields present: True",
+      "timestamp": "2025-09-24T06:29:50.811791",
+      "response_data": {
+        "status": "feedback_added",
+        "timestamp": "2025-09-24T06:29:50.808656+00:00",
+        "feedback": "This is excellent work! The summary is comprehensive and well-structured. The financial analysis provides valuable insights."
+      }
+    },
+    {
+      "test": "Mock Email",
+      "success": true,
+      "details": "Status: email_sent, To: test@testcorp.com, Fields present: True",
+      "timestamp": "2025-09-24T06:29:51.319291",
+      "response_data": {
+        "status": "email_sent",
+        "to": "test@testcorp.com",
+        "cc": [
+          "manager@testcorp.com",
+          "analyst@testcorp.com"
+        ],
+        "timestamp": "2025-09-24T06:29:51.316639+00:00",
+        "message": "Email sent successfully (mock implementation)"
+      }
+    },
+    {
+      "test": "Error Handling",
+      "success": true,
+      "details": "Non-existent SID: True, ECI: True, Output: True",
+      "timestamp": "2025-09-24T06:29:51.839313",
+      "response_data": null
+    }
+  ]
+}
